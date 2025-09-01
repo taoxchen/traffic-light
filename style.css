@@ -1,0 +1,65 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(to top, #444, #111);
+  font-family: Arial, sans-serif;
+}
+
+.traffic-light {
+  width: 120px;
+  background: #1c1c1c;
+  padding: 20px;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.7);
+  border: 4px solid #555;
+  position: relative;
+}
+
+.pole {
+  width: 20px;
+  height: 200px;
+  background: #333;
+  margin: 0 auto;
+  border-radius: 5px;
+  box-shadow: inset 0 0 10px #000;
+}
+
+.light {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background: #222;
+  margin: 0 auto;
+  transition: background 0.5s, box-shadow 0.5s;
+  box-shadow: inset 0 0 10px #000;
+}
+
+.red.on { background: red; box-shadow: 0 0 20px red; }
+.yellow.on { background: yellow; box-shadow: 0 0 20px yellow; }
+.green.on { background: limegreen; box-shadow: 0 0 20px limegreen; }
+
+.controls {
+  margin-top: 20px;
+  text-align: center;
+}
+
+button {
+  margin: 0 10px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #555;
+  color: white;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #777;
+}
